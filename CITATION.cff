@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite the article below."
-title: "PH-CVT: probabilistic hybrid CNN-Transformer U-Net for brain tumour segmentation"
+message: "If you use this code, please cite it as below."
+title: "PH-CVT: code and results for Equivalence testing and external uncertainty validation of a hybrid convolutional-transformer network for glioma segmentation"
 authors:
   - family-names: "Hameed"
     given-names: "Noureen"
@@ -18,22 +18,6 @@ doi: "10.5281/zenodo.23434518"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.23434518"
-    description: "Zenodo archive of the code, trained checkpoints and per-patient results"
+    description: "Zenodo archive of the code and per-patient results (all versions)"
 repository-code: "https://github.com/noureen83/PHCVT_BraTS2021"
 license: MIT
-preferred-citation:
-  type: article
-  title: "Hybrid Convolutional–Transformer Glioma Segmentation: Architectural Equivalence and Uncertainty Reliability Under External Distribution Shift"
-  authors:
-    - family-names: "Hameed"
-      given-names: "Noureen"
-    - family-names: "Khan"
-      given-names: "Talha Farooq"
-    - family-names: "Hussain"
-      given-names: "Majid"
-    - family-names: "Saeed"
-      given-names: "Shakeel"
-    - family-names: "Rauf"
-      given-names: "Abdul"
-  journal: "Scientific Reports"
-  year: 2026
