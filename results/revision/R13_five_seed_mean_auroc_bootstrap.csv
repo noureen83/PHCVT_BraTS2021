@@ -1,0 +1,16 @@
+score,cohort,contrast,estimate,ci95_low,ci95_high,p_two_sided
+mi_roi,internal,five-seed mean AUROC,0.8621615652416826,0.7869061435858115,0.9271578061082789,
+mi_roi,brats_africa,five-seed mean AUROC,0.804404572036151,0.6973053543352862,0.8944105677517856,
+mi_roi,ucsf_lgg,five-seed mean AUROC,0.7385024653800915,0.6533887515154623,0.8156593445799649,
+mi_roi,internal minus brats_africa,difference of five-seed mean AUROC,0.057756993205531626,-0.05917382343517023,0.18275014050714833,0.3424
+mi_roi,internal minus ucsf_lgg,difference of five-seed mean AUROC,0.12365909986159118,0.01631578770628233,0.2305682619629256,0.0266
+det_entropy_roi,internal,five-seed mean AUROC,0.7877271379512718,0.6991100476587473,0.8677898096201759,
+det_entropy_roi,brats_africa,five-seed mean AUROC,0.765173312068049,0.6447497384629401,0.8756960832656923,
+det_entropy_roi,ucsf_lgg,five-seed mean AUROC,0.6034991723962312,0.4968561229553874,0.7035428412596043,
+det_entropy_roi,internal minus brats_africa,difference of five-seed mean AUROC,0.022553825883222856,-0.11847331283322295,0.16823214761696295,0.7832
+det_entropy_roi,internal minus ucsf_lgg,difference of five-seed mean AUROC,0.18422796555504062,0.051881746537289906,0.3184439901160599,0.0072
+mi_brain,internal,five-seed mean AUROC,0.559359663716846,0.39603354319178097,0.7202864831487785,
+mi_brain,brats_africa,five-seed mean AUROC,0.5928538011695907,0.4275134867122263,0.7465066970546422,
+mi_brain,ucsf_lgg,five-seed mean AUROC,0.7488494412916682,0.6607548553025433,0.8311455715587253,
+mi_brain,internal minus brats_africa,difference of five-seed mean AUROC,-0.033494137452744766,-0.26252832148075944,0.19638611529174543,0.7686
+mi_brain,internal minus ucsf_lgg,difference of five-seed mean AUROC,-0.18948977757482222,-0.37442231685512106,-0.005726105925853133,0.0434

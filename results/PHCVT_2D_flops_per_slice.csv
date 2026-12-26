@@ -1,0 +1,13 @@
+model,parameters,gmacs_per_slice,gflops_per_slice
+PHCVT_proposed,17939655,5.962,11.924
+PHCVT_lite,3612903,1.411,2.822
+UNet,7763395,4.724,9.449
+ResUNet,8111683,4.990,9.979
+AttentionUNet,7852119,4.830,9.660
+SwinUnet,27158244,3.051,6.103
+TransUNet,105205619,14.727,29.453
+PHCVT_segmentation_only,17889859,5.961,11.923
+PHCVT_no_transformer,7851207,4.959,9.919
+PHCVT_no_aspp,16758471,5.844,11.688
+PHCVT_no_attention_fusion,17643975,5.932,11.865
+PHCVT_no_auxiliary,17939268,5.961,11.923

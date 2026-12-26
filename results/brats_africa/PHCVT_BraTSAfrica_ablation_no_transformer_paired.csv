@@ -1,0 +1,10 @@
+model,comparator,region,diff,ci95_low,ci95_high,ci90_low,ci90_high,p_boot,p_holm
+PHCVT_no_transformer,PHCVT_proposed,WT,0.0006,-0.0055,0.0066,-0.0045,0.0056,0.848,1.0
+PHCVT_no_transformer,PHCVT_proposed,TC,-0.0003,-0.0133,0.0131,-0.0113,0.011,0.9454,1.0
+PHCVT_no_transformer,PHCVT_proposed,ET,-0.0078,-0.0173,0.0013,-0.0157,-0.0003,0.0894,0.2682
+PHCVT_no_transformer,UNet,WT,-0.0026,-0.0146,0.0088,-0.0122,0.0068,0.6576,0.6576
+PHCVT_no_transformer,UNet,TC,-0.0192,-0.0398,-0.0003,-0.0362,-0.003,0.046,0.092
+PHCVT_no_transformer,UNet,ET,-0.0316,-0.0475,-0.0177,-0.0446,-0.0196,0.0001,0.0003
+PHCVT_proposed,UNet,WT,-0.0032,-0.0123,0.0059,-0.0109,0.0044,0.491,0.491
+PHCVT_proposed,UNet,TC,-0.0189,-0.0421,0.0036,-0.0383,0.0005,0.1082,0.2164
+PHCVT_proposed,UNet,ET,-0.0238,-0.0394,-0.0082,-0.0371,-0.0109,0.0022,0.0066

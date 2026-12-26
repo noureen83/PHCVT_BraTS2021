@@ -1,0 +1,28 @@
+cohort,protocol,comparator,metric,diff,ci90_low,ci90_high,smallest_equivalence_margin,eq_0.005,eq_0.0075,eq_0.01,eq_0.015,eq_0.02
+BraTS 2021 internal,selected-slice,PHCVT_lite,mean Dice,0.003486558877504,0.0018068952403101,0.0054866671882438,0.0054866671882438,False,True,True,True,True
+BraTS 2021 internal,selected-slice,UNet,mean Dice,-0.0031029892986104,-0.0053131366262042,-0.0008093441661272,0.0053131366262042,False,True,True,True,True
+BraTS 2021 internal,selected-slice,ResUNet,mean Dice,-0.0025625956611816,-0.0047365774007079,-0.000184598429756,0.0047365774007079,True,True,True,True,True
+BraTS 2021 internal,selected-slice,AttentionUNet,mean Dice,-0.0022099960820007,-0.0044303792008065,0.0002969205476449,0.0044303792008065,True,True,True,True,True
+BraTS 2021 internal,selected-slice,SwinUnet,mean Dice,0.0173174720194998,0.0125516537241593,0.0226442482292079,0.0226442482292079,False,False,False,False,False
+BraTS 2021 internal,selected-slice,TransUNet,mean Dice,0.0030588092863957,6.256773962954295e-06,0.0064360869268105,0.0064360869268105,False,True,True,True,True
+BraTS 2021 internal,full-volume,UNet,mean Dice,-0.0030227087823919,-0.0049324393050781,-0.0011212065895997,0.0049324393050781,True,True,True,True,True
+BraTS 2021 internal,full-volume,ResUNet,mean Dice,-0.0028506609519685,-0.0045155974346202,-0.0013050201853852,0.0045155974346202,True,True,True,True,True
+BraTS 2021 internal,full-volume,AttentionUNet,mean Dice,-0.0035899315033632,-0.0054172008190565,-0.0018096925765944,0.0054172008190565,False,True,True,True,True
+BraTS 2021 internal,full-volume ensemble,UNet,mean Dice,-0.0033077803444009,-0.0054739408427304,-0.0012085368566404,0.0054739408427304,False,True,True,True,True
+BraTS 2021 internal,full-volume ensemble,ResUNet,mean Dice,-0.0032779562997635,-0.0050727818751556,-0.0016443296811417,0.0050727818751556,False,True,True,True,True
+BraTS 2021 internal,full-volume ensemble,AttentionUNet,mean Dice,-0.00349993773776,-0.0053866572092125,-0.0017825249087776,0.0053866572092125,False,True,True,True,True
+BraTS-Africa,"full-volume, 5-seed mean",UNet,WT Dice,-0.0012,-0.0089,0.0069,0.0089,False,False,True,True,True
+BraTS-Africa,"full-volume, 5-seed mean",UNet,TC Dice,-0.0199,-0.033,-0.0076,0.033,False,False,False,False,False
+BraTS-Africa,"full-volume, 5-seed mean",UNet,ET Dice,-0.0196,-0.0295,-0.0102,0.0295,False,False,False,False,False
+BraTS-Africa,"full-volume, 5-seed mean",ResUNet,WT Dice,0.0015,-0.0037,0.0068,0.0068,False,True,True,True,True
+BraTS-Africa,"full-volume, 5-seed mean",ResUNet,TC Dice,-0.0084,-0.0176,0.0007,0.0176,False,False,False,False,True
+BraTS-Africa,"full-volume, 5-seed mean",ResUNet,ET Dice,-0.0083,-0.0166,-0.0002,0.0166,False,False,False,False,True
+BraTS-Africa,"full-volume, 5-seed mean",AttentionUNet,WT Dice,0.0008,-0.0059,0.0081,0.0081,False,False,True,True,True
+BraTS-Africa,"full-volume, 5-seed mean",AttentionUNet,TC Dice,-0.0197,-0.0327,-0.0074,0.0327,False,False,False,False,False
+BraTS-Africa,"full-volume, 5-seed mean",AttentionUNet,ET Dice,-0.0146,-0.0251,-0.0048,0.0251,False,False,False,False,False
+UCSF-PDGM,"full-volume, single",U-Net,WT Dice,0.0044984357014417,-0.0009970596971567,0.0126616863539198,0.0126616863539198,False,False,False,True,True
+UCSF-PDGM,"full-volume, single",ResU-Net,WT Dice,0.0038183056864377,-9.575356128065372e-06,0.0088083514639004,0.0088083514639004,False,False,True,True,True
+UCSF-PDGM,"full-volume, single",Attention U-Net,WT Dice,0.0066953988549932,0.0013280189706927,0.0144037739882085,0.0144037739882085,False,False,False,True,True
+UCSF-PDGM,"full-volume, ensemble",U-Net,WT Dice,0.0037897714474406,-0.0030438422884523,0.0137628202448903,0.0137628202448903,False,False,False,True,True
+UCSF-PDGM,"full-volume, ensemble",ResU-Net,WT Dice,0.0020671125449547,-0.002189496838133,0.0074525464047806,0.0074525464047806,False,True,True,True,True
+UCSF-PDGM,"full-volume, ensemble",Attention U-Net,WT Dice,0.0071423613923961,0.0002420900496767,0.0166575520707073,0.0166575520707073,False,False,False,False,True

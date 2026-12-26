@@ -1,0 +1,91 @@
+cohort,cutoff,missed,worst_region,principal_error,n
+brats_africa,internal-test cutoff,False,ET,over-segmentation,3
+brats_africa,internal-test cutoff,False,ET,region missed entirely,5
+brats_africa,internal-test cutoff,False,ET,under-segmentation,33
+brats_africa,internal-test cutoff,False,TC,over-segmentation,18
+brats_africa,internal-test cutoff,False,TC,region missed entirely,3
+brats_africa,internal-test cutoff,False,TC,under-segmentation,7
+brats_africa,internal-test cutoff,False,WT,over-segmentation,1
+brats_africa,internal-test cutoff,False,WT,under-segmentation,2
+brats_africa,internal-test cutoff,True,ET,region missed entirely,6
+brats_africa,internal-test cutoff,True,ET,under-segmentation,4
+brats_africa,internal-test cutoff,True,TC,over-segmentation,13
+brats_africa,internal-test cutoff,True,TC,region missed entirely,1
+brats_africa,internal-test cutoff,True,TC,under-segmentation,3
+brats_africa,validation cutoff,False,ET,over-segmentation,3
+brats_africa,validation cutoff,False,ET,region missed entirely,6
+brats_africa,validation cutoff,False,ET,under-segmentation,34
+brats_africa,validation cutoff,False,TC,over-segmentation,22
+brats_africa,validation cutoff,False,TC,region missed entirely,3
+brats_africa,validation cutoff,False,TC,under-segmentation,8
+brats_africa,validation cutoff,False,WT,over-segmentation,1
+brats_africa,validation cutoff,False,WT,under-segmentation,2
+brats_africa,validation cutoff,True,ET,region missed entirely,5
+brats_africa,validation cutoff,True,ET,under-segmentation,3
+brats_africa,validation cutoff,True,TC,over-segmentation,9
+brats_africa,validation cutoff,True,TC,region missed entirely,1
+brats_africa,validation cutoff,True,TC,under-segmentation,2
+internal,internal-test cutoff,False,ET,false-positive call (reference empty),4
+internal,internal-test cutoff,False,ET,over-segmentation,5
+internal,internal-test cutoff,False,ET,region missed entirely,2
+internal,internal-test cutoff,False,ET,under-segmentation,5
+internal,internal-test cutoff,False,TC,over-segmentation,12
+internal,internal-test cutoff,False,TC,under-segmentation,9
+internal,internal-test cutoff,False,WT,under-segmentation,7
+internal,internal-test cutoff,True,ET,false-positive call (reference empty),7
+internal,internal-test cutoff,True,ET,over-segmentation,2
+internal,internal-test cutoff,True,ET,region missed entirely,6
+internal,internal-test cutoff,True,ET,under-segmentation,10
+internal,internal-test cutoff,True,TC,over-segmentation,10
+internal,internal-test cutoff,True,TC,region missed entirely,1
+internal,internal-test cutoff,True,TC,under-segmentation,7
+internal,internal-test cutoff,True,WT,under-segmentation,7
+internal,validation cutoff,False,ET,false-positive call (reference empty),8
+internal,validation cutoff,False,ET,over-segmentation,6
+internal,validation cutoff,False,ET,region missed entirely,2
+internal,validation cutoff,False,ET,under-segmentation,5
+internal,validation cutoff,False,TC,over-segmentation,14
+internal,validation cutoff,False,TC,under-segmentation,9
+internal,validation cutoff,False,WT,under-segmentation,9
+internal,validation cutoff,True,ET,false-positive call (reference empty),3
+internal,validation cutoff,True,ET,over-segmentation,1
+internal,validation cutoff,True,ET,region missed entirely,6
+internal,validation cutoff,True,ET,under-segmentation,10
+internal,validation cutoff,True,TC,over-segmentation,8
+internal,validation cutoff,True,TC,region missed entirely,1
+internal,validation cutoff,True,TC,under-segmentation,7
+internal,validation cutoff,True,WT,under-segmentation,5
+ucsf_lgg,internal-test cutoff,False,ET,false-positive call (reference empty),1
+ucsf_lgg,internal-test cutoff,False,ET,over-segmentation,3
+ucsf_lgg,internal-test cutoff,False,ET,under-segmentation,5
+ucsf_lgg,internal-test cutoff,False,TC,false-positive call (reference empty),34
+ucsf_lgg,internal-test cutoff,False,TC,over-segmentation,22
+ucsf_lgg,internal-test cutoff,False,TC,region missed entirely,5
+ucsf_lgg,internal-test cutoff,False,TC,under-segmentation,3
+ucsf_lgg,internal-test cutoff,False,WT,over-segmentation,1
+ucsf_lgg,internal-test cutoff,False,WT,under-segmentation,7
+ucsf_lgg,internal-test cutoff,True,ET,false-positive call (reference empty),1
+ucsf_lgg,internal-test cutoff,True,ET,over-segmentation,5
+ucsf_lgg,internal-test cutoff,True,ET,under-segmentation,13
+ucsf_lgg,internal-test cutoff,True,TC,false-positive call (reference empty),176
+ucsf_lgg,internal-test cutoff,True,TC,over-segmentation,26
+ucsf_lgg,internal-test cutoff,True,TC,region missed entirely,14
+ucsf_lgg,internal-test cutoff,True,TC,under-segmentation,7
+ucsf_lgg,internal-test cutoff,True,WT,under-segmentation,1
+ucsf_lgg,validation cutoff,False,ET,false-positive call (reference empty),1
+ucsf_lgg,validation cutoff,False,ET,over-segmentation,3
+ucsf_lgg,validation cutoff,False,ET,under-segmentation,7
+ucsf_lgg,validation cutoff,False,TC,false-positive call (reference empty),48
+ucsf_lgg,validation cutoff,False,TC,over-segmentation,24
+ucsf_lgg,validation cutoff,False,TC,region missed entirely,5
+ucsf_lgg,validation cutoff,False,TC,under-segmentation,4
+ucsf_lgg,validation cutoff,False,WT,over-segmentation,1
+ucsf_lgg,validation cutoff,False,WT,under-segmentation,7
+ucsf_lgg,validation cutoff,True,ET,false-positive call (reference empty),1
+ucsf_lgg,validation cutoff,True,ET,over-segmentation,5
+ucsf_lgg,validation cutoff,True,ET,under-segmentation,11
+ucsf_lgg,validation cutoff,True,TC,false-positive call (reference empty),162
+ucsf_lgg,validation cutoff,True,TC,over-segmentation,24
+ucsf_lgg,validation cutoff,True,TC,region missed entirely,14
+ucsf_lgg,validation cutoff,True,TC,under-segmentation,6
+ucsf_lgg,validation cutoff,True,WT,under-segmentation,1

@@ -1,0 +1,3 @@
+threshold,all_slices,slices_1_to_19_voxels,patients_with_such_slices,missed,missed_percent
+0.25,29140,368,158,251,68.2
+0.5,29140,368,158,272,73.9

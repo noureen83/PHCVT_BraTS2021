@@ -1,0 +1,16 @@
+cohort,seed,failures,failures_after_disregarding_sub01ml,ceased,ref_empty_ET,ref_empty_TC,poor_WT,fp_TC_or_ET,fp_ET,fail_and_poorWT,fail_and_fp_only
+internal,42,21,21,0,3,0,6,2,2,3,2
+internal,123,19,19,0,3,0,7,2,2,3,2
+internal,2026,19,19,0,3,0,6,2,2,3,2
+internal,27182,17,17,0,3,0,7,2,2,3,2
+internal,31415,18,18,0,3,0,7,2,2,4,2
+brats_africa,42,22,22,0,0,0,7,0,0,6,0
+brats_africa,123,22,22,0,0,0,5,0,0,5,0
+brats_africa,2026,19,19,0,0,0,6,0,0,4,0
+brats_africa,27182,18,18,0,0,0,7,0,0,6,0
+brats_africa,31415,18,18,0,0,0,5,0,0,5,0
+ucsf_lgg,42,68,55,13,74,70,8,33,7,5,33
+ucsf_lgg,123,64,51,13,74,70,8,27,3,5,27
+ucsf_lgg,2026,63,53,10,74,70,9,31,5,6,31
+ucsf_lgg,27182,66,58,8,74,70,7,36,9,4,36
+ucsf_lgg,31415,63,58,5,74,70,7,35,4,4,35
